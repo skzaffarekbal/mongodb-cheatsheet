@@ -24,6 +24,6 @@ show collections
 - Sorting, limiting, and counting results
 - Practice topics such as aggregation, indexes, validation, transactions, and backups
 
-## Note
+## Additional Resources
 
-The full command examples and practice notes are kept in [mongodb.md](mongodb.md). This README is intentionally short so it does not repeat the same content.
+- Mongoose cheat sheet: [mongoose.md](mongoose.md)
